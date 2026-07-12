@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee List</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #faf8f4;
+      color: #1a1a1a;
+      min-height: 100vh;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: normal;
+      margin-bottom: 0.25rem;
+    }
+
+    .count {
+      color: #777;
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .controls {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .search {
+      flex: 1;
+      min-width: 220px;
+      padding: 0.65rem 0.9rem;
+      font-family: inherit;
+      font-size: 1rem;
+      border: 1px solid #d8d4cc;
+      border-radius: 6px;
+      background: #fff;
+      outline: none;
+    }
+
+    .search:focus {
+      border-color: #999;
+    }
+
+    .sort {
+      padding: 0.65rem 0.9rem;
+      font-family: inherit;
+      font-size: 1rem;
+      border: 1px solid #d8d4cc;
+      border-radius: 6px;
+      background: #fff;
+      color: #1a1a1a;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .sort:focus {
+      border-color: #999;
+    }
+
+    .toggle {
+      display: inline-flex;
+      border: 1px solid #d8d4cc;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .toggle button {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.9rem;
+      padding: 0.65rem 1rem;
+      border: none;
+      background: #fff;
+      color: #555;
+      cursor: pointer;
+    }
+
+    .toggle button + button {
+      border-left: 1px solid #d8d4cc;
+    }
+
+    .toggle button.active {
+      background: #2e2a24;
+      color: #faf8f4;
+    }
+
+    .company-group {
+      border: 1px solid #e2ddd3;
+      border-radius: 8px;
+      background: #fff;
+      margin-bottom: 1rem;
+      overflow: hidden;
+    }
+
+    .company-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.8rem 1rem;
+      background: #f3efe7;
+      border-bottom: 1px solid #e2ddd3;
+    }
+
+    .company-name {
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    .company-count {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.8rem;
+      color: #888;
+      white-space: nowrap;
+    }
+
+    .company-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding: 0.65rem 1rem;
+      flex-wrap: wrap;
+    }
+
+    .company-row + .company-row {
+      border-top: 1px solid #efebe2;
+    }
+
+    .company-row .who {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .company-row .loc {
+      color: #777;
+      font-size: 0.9rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th {
+      text-align: left;
+      font-size: 0.8rem;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #999;
+      font-weight: 600;
+      padding: 0.5rem 0.75rem;
+      border-bottom: 2px solid #e2ddd3;
+    }
+
+    td {
+      padding: 1rem 0.75rem;
+      font-size: 1.05rem;
+      border-bottom: 1px solid #e2ddd3;
+      vertical-align: top;
+    }
+
+    td.location {
+      color: #555;
+      white-space: nowrap;
+    }
+
+    .badge {
+      display: inline-block;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge.current { background: #e3efe3; color: #2e6b34; }
+    .badge.past { background: #eee9df; color: #857c6b; }
+    .badge.unknown { background: #f0ede6; color: #aaa; }
+
+    .empty, .error {
+      text-align: center;
+      color: #999;
+      padding: 2rem;
+      font-style: italic;
+    }
+
+    .error { color: #b0413e; }
+
+    @media (max-width: 480px) {
+      td { font-size: 0.95rem; padding: 0.75rem 0.5rem; }
+      th { padding: 0.4rem 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Employee List</h1>
+    <p class="count" id="count"></p>
+    <div class="controls">
+      <input type="text" class="search" id="search" placeholder="Search by name, location, employer, or status…">
+      <select class="sort" id="sort" aria-label="Sort order">
+        <option value="default">Original order</option>
+        <option value="employer-top" selected>Top employer → least</option>
+        <option value="employer-asc">Employer A → Z</option>
+        <option value="employer-desc">Employer Z → A</option>
+      </select>
+      <div class="toggle" role="group" aria-label="View">
+        <button id="view-people" class="active">People</button>
+        <button id="view-companies">By Company</button>
+      </div>
+    </div>
+    <div id="groups" hidden></div>
+    <table id="table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Location</th>
+          <th>Employer</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <script>
+    const tbody = document.getElementById('tbody');
+    const countEl = document.getElementById('count');
+    const searchEl = document.getElementById('search');
+    let employees = [];
+
+    function statusBadge(status) {
+      if (!status) return '<span class="badge unknown">—</span>';
+      const cls = status.toLowerCase().startsWith('past') ? 'past' : 'current';
+      return `<span class="badge ${cls}">${escapeHtml(status)}</span>`;
+    }
+
+    function render(list) {
+      if (list.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="4" class="empty">No matching employees</td></tr>';
+      } else {
+        tbody.innerHTML = list.map(e => `
+          <tr>
+            <td>${escapeHtml(e.name)}</td>
+            <td class="location">${escapeHtml(e.location)}</td>
+            <td>${escapeHtml(e.employer)}</td>
+            <td>${statusBadge(e.status)}</td>
+          </tr>
+        `).join('');
+      }
+      const people = new Set(list.map(e => e.name)).size;
+      countEl.textContent = `${list.length} of ${employees.length} records · ${people} people`;
+    }
+
+    function renderGroups(list) {
+      const groupsEl = document.getElementById('groups');
+      if (list.length === 0) {
+        groupsEl.innerHTML = '<p class="empty">No matching employees</p>';
+        countEl.textContent = `0 companies · 0 of ${employees.length} records`;
+        return;
+      }
+      const groups = new Map();
+      for (const e of list) {
+        if (!groups.has(e.employer)) groups.set(e.employer, []);
+        groups.get(e.employer).push(e);
+      }
+      let names = [...groups.keys()];
+      const mode = sortEl.value;
+      if (mode === 'employer-top') {
+        names.sort((a, b) =>
+          groups.get(b).length - groups.get(a).length ||
+          a.localeCompare(b, undefined, { sensitivity: 'base' }));
+      } else if (mode !== 'default') {
+        names.sort((a, b) => a.localeCompare(b, undefined, { sensitivity: 'base' }));
+        if (mode === 'employer-desc') names.reverse();
+      }
+      groupsEl.innerHTML = names.map(name => {
+        const members = groups.get(name);
+        return `
+          <div class="company-group">
+            <div class="company-header">
+              <span class="company-name">${escapeHtml(name)}</span>
+              <span class="company-count">${members.length} ${members.length === 1 ? 'person' : 'people'}</span>
+            </div>
+            ${members.map(e => `
+              <div class="company-row">
+                <span class="who">${escapeHtml(e.name)} <span class="loc">· ${escapeHtml(e.location)}</span></span>
+                ${statusBadge(e.status)}
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }).join('');
+      countEl.textContent = `${groups.size} companies · ${list.length} of ${employees.length} records`;
+    }
+
+    function escapeHtml(str) {
+      const div = document.createElement('div');
+      div.textContent = str;
+      return div.innerHTML;
+    }
+
+    const sortEl = document.getElementById('sort');
+    const peopleBtn = document.getElementById('view-people');
+    const companiesBtn = document.getElementById('view-companies');
+    let view = 'people';
+
+    function update() {
+      const q = searchEl.value.trim().toLowerCase();
+      let list = employees.filter(e =>
+        e.name.toLowerCase().includes(q) ||
+        e.location.toLowerCase().includes(q) ||
+        e.employer.toLowerCase().includes(q) ||
+        e.status.toLowerCase().includes(q)
+      );
+      document.getElementById('table').hidden = view === 'companies';
+      document.getElementById('groups').hidden = view === 'people';
+      if (view === 'companies') {
+        renderGroups(list);
+        return;
+      }
+      const mode = sortEl.value;
+      if (mode === 'employer-top') {
+        const counts = {};
+        for (const e of list) counts[e.employer] = (counts[e.employer] || 0) + 1;
+        list = list.slice().sort((a, b) =>
+          counts[b.employer] - counts[a.employer] ||
+          a.employer.localeCompare(b.employer, undefined, { sensitivity: 'base' }));
+      } else if (mode === 'employer-asc' || mode === 'employer-desc') {
+        list = list.slice().sort((a, b) =>
+          a.employer.localeCompare(b.employer, undefined, { sensitivity: 'base' }));
+        if (mode === 'employer-desc') list.reverse();
+      }
+      render(list);
+    }
+
+    function setView(v) {
+      view = v;
+      peopleBtn.classList.toggle('active', v === 'people');
+      companiesBtn.classList.toggle('active', v === 'companies');
+      update();
+    }
+
+    peopleBtn.addEventListener('click', () => setView('people'));
+    companiesBtn.addEventListener('click', () => setView('companies'));
+    searchEl.addEventListener('input', update);
+    sortEl.addEventListener('change', update);
+
+    fetch('employees.json')
+      .then(res => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then(data => {
+        employees = data.employees;
+        update();
+      })
+      .catch(err => {
+        tbody.innerHTML = `<tr><td colspan="3" class="error">Could not load employees.json (${err.message}). Serve this page over HTTP — e.g. run: python3 -m http.server</td></tr>`;
+        countEl.textContent = '';
+      });
+  </script>
+</body>
+</html>

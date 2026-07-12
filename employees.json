@@ -1,0 +1,1492 @@
+{
+  "employees": [
+    {
+      "name": "AKHILA T.",
+      "location": "United Arab Emirates",
+      "employer": "Konjac Skinfood Cosmetics",
+      "status": ""
+    },
+    {
+      "name": "Rohan Kangale",
+      "location": "Dubai",
+      "employer": "Careem",
+      "status": ""
+    },
+    {
+      "name": "Rohan Kangale",
+      "location": "Abu Dhabi",
+      "employer": "ETS",
+      "status": ""
+    },
+    {
+      "name": "Nikhil Bhaskar",
+      "location": "United Arab Emirates",
+      "employer": "Nustone Products Ltd",
+      "status": ""
+    },
+    {
+      "name": "Amith Ramachandran",
+      "location": "Abu Dhabi",
+      "employer": "LIQUiDITY Group",
+      "status": "Current"
+    },
+    {
+      "name": "Moni Bahar Tinne",
+      "location": "Dubai",
+      "employer": "Broadridge",
+      "status": "Current"
+    },
+    {
+      "name": "Ahsan Khan",
+      "location": "Abu Dhabi",
+      "employer": "Department of Government Enablement",
+      "status": "Current"
+    },
+    {
+      "name": "Yasin Khan",
+      "location": "Dubai",
+      "employer": "Wali Consultancy",
+      "status": "Current (concurrent)"
+    },
+    {
+      "name": "Yasin Khan",
+      "location": "Dubai",
+      "employer": "Veritas Zone",
+      "status": "Current (concurrent)"
+    },
+    {
+      "name": "Sonu Kumar",
+      "location": "Dubai",
+      "employer": "IC Markets",
+      "status": "Current"
+    },
+    {
+      "name": "Ali Asghar Saeedi",
+      "location": "Dubai",
+      "employer": "BimeBazar",
+      "status": "Current (Open to work for other roles)"
+    },
+    {
+      "name": "Poornima Poojary",
+      "location": "Abu Dhabi",
+      "employer": "e& UAE",
+      "status": "Current (Open to work for other roles)"
+    },
+    {
+      "name": "Amar Jeet Sharma",
+      "location": "Dubai",
+      "employer": "TeamApt Inc. (now Moniepoint Inc)",
+      "status": "Current"
+    },
+    {
+      "name": "Nabeel P P",
+      "location": "Dubai",
+      "employer": "Emirates Group",
+      "status": "Current"
+    },
+    {
+      "name": "Saad Rasool Butt",
+      "location": "Dubai",
+      "employer": "IMMIN8 Labs",
+      "status": "Current"
+    },
+    {
+      "name": "Saad Rasool Butt",
+      "location": "Dubai",
+      "employer": "Bezoge Earth",
+      "status": "Past"
+    },
+    {
+      "name": "Eric L.",
+      "location": "Dubai",
+      "employer": "Ratelimitly",
+      "status": "Current"
+    },
+    {
+      "name": "Mousharraf Anwar",
+      "location": "Abu Dhabi",
+      "employer": "Contract Resources Pty Ltd",
+      "status": "Current"
+    },
+    {
+      "name": "Arshdeep Singh",
+      "location": "Dubai",
+      "employer": "Constructive Technologies Group",
+      "status": "Current"
+    },
+    {
+      "name": "Kapil Choudhary",
+      "location": "United Arab Emirates",
+      "employer": "Space42",
+      "status": "Current"
+    },
+    {
+      "name": "Kapil Choudhary",
+      "location": "United Arab Emirates",
+      "employer": "G42",
+      "status": "Current"
+    },
+    {
+      "name": "Kapil Choudhary",
+      "location": "Dubai",
+      "employer": "Emirates",
+      "status": "Past"
+    },
+    {
+      "name": "Muhammad Ahsan Zaman",
+      "location": "Dubai",
+      "employer": "Krank",
+      "status": "Current"
+    },
+    {
+      "name": "Muhammad Ahsan Zaman",
+      "location": "Dubai",
+      "employer": "Binance",
+      "status": "Past"
+    },
+    {
+      "name": "Muhammad Ahsan Zaman",
+      "location": "United Arab Emirates",
+      "employer": "Tradeling",
+      "status": "Past"
+    },
+    {
+      "name": "Muhammad Ahsan Zaman",
+      "location": "Dubai",
+      "employer": "TechVista Systems",
+      "status": "Past"
+    },
+    {
+      "name": "Debobroto T.",
+      "location": "Dubai",
+      "employer": "desertcart",
+      "status": "Current"
+    },
+    {
+      "name": "Debobroto T.",
+      "location": "Abu Dhabi",
+      "employer": "Foxy",
+      "status": "Past"
+    },
+    {
+      "name": "Debobroto T.",
+      "location": "Dubai",
+      "employer": "Socienta",
+      "status": "Past"
+    },
+    {
+      "name": "Debobroto T.",
+      "location": "Dubai",
+      "employer": "Chartercross Capital Management",
+      "status": "Past"
+    },
+    {
+      "name": "Benyamin Siregar",
+      "location": "Dubai",
+      "employer": "DMCC",
+      "status": "Current"
+    },
+    {
+      "name": "Anagha Swaminathan",
+      "location": "Dubai, UAE",
+      "employer": "Emirates",
+      "status": "Current"
+    },
+    {
+      "name": "Anagha Swaminathan",
+      "location": "Dubai, UAE",
+      "employer": "Karma Technologies LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Mazhar Javaid",
+      "location": "Dubai, UAE",
+      "employer": "emaratech",
+      "status": "Current"
+    },
+    {
+      "name": "Mazhar Javaid",
+      "location": "Dubai, UAE",
+      "employer": "Department of Health Abu Dhabi",
+      "status": "Past"
+    },
+    {
+      "name": "Kamila Nasrin MP",
+      "location": "Sharjah, UAE",
+      "employer": "Fintune Accounting Services LLC",
+      "status": "Current"
+    },
+    {
+      "name": "Kavya Suvarna",
+      "location": "UAE",
+      "employer": "Emirates",
+      "status": "Current"
+    },
+    {
+      "name": "Abshar Palangat",
+      "location": "Dubai, UAE",
+      "employer": "TravelUp Group PLC",
+      "status": "Current"
+    },
+    {
+      "name": "Abshar Palangat",
+      "location": "Dubai, UAE",
+      "employer": "Confidential, Dubai",
+      "status": "Past"
+    },
+    {
+      "name": "Khurram Shehzad",
+      "location": "Abu Dhabi, UAE",
+      "employer": "ONE ECM",
+      "status": "Current"
+    },
+    {
+      "name": "Rahul Puzhakkal",
+      "location": "Dubai, UAE",
+      "employer": "Grand Hypermarkets",
+      "status": "Current"
+    },
+    {
+      "name": "Shrikanth Hebbar",
+      "location": "Dubai, UAE",
+      "employer": "Nakheel",
+      "status": "Current"
+    },
+    {
+      "name": "Ramanathan Somasundaram",
+      "location": "Dubai, UAE",
+      "employer": "Dicetek LLC",
+      "status": "Current"
+    },
+    {
+      "name": "Ramanathan Somasundaram",
+      "location": "Dubai, UAE",
+      "employer": "Voizzit",
+      "status": "Past"
+    },
+    {
+      "name": "Ramanathan Somasundaram",
+      "location": "Dubai, UAE",
+      "employer": "Synechron",
+      "status": "Past"
+    },
+    {
+      "name": "Mohamed Sauood",
+      "location": "Dubai, UAE",
+      "employer": "Amadeus",
+      "status": "Current"
+    },
+    {
+      "name": "Mohamed Sauood",
+      "location": "Dubai, UAE",
+      "employer": "AHOY",
+      "status": "Past"
+    },
+    {
+      "name": "Mohamed Sauood",
+      "location": "Dubai, UAE",
+      "employer": "TNC Group",
+      "status": "Past"
+    },
+    {
+      "name": "Ajay Chaurasia",
+      "location": "Abu Dhabi, UAE",
+      "employer": "SKYGROUND",
+      "status": "Current"
+    },
+    {
+      "name": "Ajay Chaurasia",
+      "location": "Abu Dhabi, UAE",
+      "employer": "Estia Software DMCC",
+      "status": "Past"
+    },
+    {
+      "name": "Ajay Chaurasia",
+      "location": "Abu Dhabi, UAE",
+      "employer": "Callsign",
+      "status": "Past"
+    },
+    {
+      "name": "Ajay Chaurasia",
+      "location": "Abu Dhabi, UAE",
+      "employer": "Appsintegra",
+      "status": "Past"
+    },
+    {
+      "name": "Ajay Chaurasia",
+      "location": "Abu Dhabi, UAE",
+      "employer": "Mashreq Bank",
+      "status": "Past"
+    },
+    {
+      "name": "Ajay Chaurasia",
+      "location": "Abu Dhabi, UAE",
+      "employer": "RAKBANK",
+      "status": "Past"
+    },
+    {
+      "name": "shalini suresh",
+      "location": "Dubai, UAE",
+      "employer": "Emirates",
+      "status": "Current"
+    },
+    {
+      "name": "Nafeela Banu N",
+      "location": "Dubai, UAE",
+      "employer": "Jyffit - A Smart Move",
+      "status": "Current"
+    },
+    {
+      "name": "Nagarjuna Paritala",
+      "location": "Abu Dhabi, UAE",
+      "employer": "K2",
+      "status": "Current"
+    },
+    {
+      "name": "Nagarjuna Paritala",
+      "location": "Abu Dhabi, UAE",
+      "employer": "Mashreq Bank",
+      "status": "Past"
+    },
+    {
+      "name": "Nagarjuna Paritala",
+      "location": "Abu Dhabi, UAE",
+      "employer": "Emirates",
+      "status": "Past"
+    },
+    {
+      "name": "Talha Iftikhar",
+      "location": "UAE",
+      "employer": "Etisalat",
+      "status": "Current"
+    },
+    {
+      "name": "Muhammad Qanah",
+      "location": "Dubai, UAE",
+      "employer": "Dubai Health Authority",
+      "status": "Current"
+    },
+    {
+      "name": "Muhammad Qanah",
+      "location": "Dubai, UAE",
+      "employer": "UAE Technologies LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Muhammad Qanah",
+      "location": "Dubai, UAE",
+      "employer": "City of Gold",
+      "status": "Past"
+    },
+    {
+      "name": "Muhammad Qanah",
+      "location": "Dubai, UAE",
+      "employer": "Majarra",
+      "status": "Past"
+    },
+    {
+      "name": "Muhammad Qanah",
+      "location": "Dubai, UAE",
+      "employer": "alfarasha",
+      "status": "Past"
+    },
+    {
+      "name": "Vidya L",
+      "location": "Dubai, UAE",
+      "employer": "Course.Tours",
+      "status": "Past"
+    },
+    {
+      "name": "Vidya L",
+      "location": "Dubai, UAE",
+      "employer": "Qasr Almas Information Technology Co",
+      "status": "Past"
+    },
+    {
+      "name": "Anas Kaleem",
+      "location": "Dubai, UAE",
+      "employer": "Emirates Flight Catering",
+      "status": "Current"
+    },
+    {
+      "name": "Chetna Luthra Malhotra",
+      "location": "Dubai, UAE",
+      "employer": "Astek Middle East",
+      "status": "Current"
+    },
+    {
+      "name": "Aflak Arshi",
+      "location": "Abu Dhabi, UAE",
+      "employer": "Abu Dhabi TAMM",
+      "status": "Current"
+    },
+    {
+      "name": "Arshe Alam",
+      "location": "Dubai, UAE",
+      "employer": "Difx Technology",
+      "status": "Current"
+    },
+    {
+      "name": "Arshe Alam",
+      "location": "Dubai, UAE",
+      "employer": "Fintech4X",
+      "status": "Past"
+    },
+    {
+      "name": "Arshe Alam",
+      "location": "Dubai, UAE",
+      "employer": "NorthLadder",
+      "status": "Past"
+    },
+    {
+      "name": "Arshe Alam",
+      "location": "Dubai, UAE",
+      "employer": "Labaiik",
+      "status": "Past"
+    },
+    {
+      "name": "Arshe Alam",
+      "location": "Dubai, UAE",
+      "employer": "Customer Experience Group",
+      "status": "Past"
+    },
+    {
+      "name": "Arshe Alam",
+      "location": "Dubai, UAE",
+      "employer": "Block Gemini Technologies FZ-LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Abdul Kadir Chaudhari",
+      "location": "Dubai, UAE",
+      "employer": "Five Luxury Properties",
+      "status": "Current"
+    },
+    {
+      "name": "saad sarwar",
+      "location": "Sharjah, UAE",
+      "employer": "Blue Iris",
+      "status": "Current"
+    },
+    {
+      "name": "Mahammad Ansar",
+      "location": "Dubai, UAE",
+      "employer": "Kleindienst Group",
+      "status": "Current"
+    },
+    {
+      "name": "Mahammad Ansar",
+      "location": "Dubai, UAE",
+      "employer": "Indus Real Estate",
+      "status": "Past"
+    },
+    {
+      "name": "Mahammad Ansar",
+      "location": "Dubai, UAE",
+      "employer": "Al Masat Information Technology",
+      "status": "Past"
+    },
+    {
+      "name": "Anas Akhtar",
+      "location": "Dubai UAE",
+      "employer": "Drydocks World - Dubai",
+      "status": "Current"
+    },
+    {
+      "name": "Muhamad Afreen N",
+      "location": "Dubai UAE",
+      "employer": "Aal Mir Trading Co. L.L.C",
+      "status": "Current"
+    },
+    {
+      "name": "Meghana P",
+      "location": "Dubai UAE",
+      "employer": "Tendercare FZE",
+      "status": "Current"
+    },
+    {
+      "name": "Meghana P",
+      "location": "Dubai UAE",
+      "employer": "TalentMicro Innovations FZE UAE",
+      "status": "Past"
+    },
+    {
+      "name": "Muhammad Haris Zaheer",
+      "location": "Dubai UAE",
+      "employer": "Dicetek LLC",
+      "status": "Current"
+    },
+    {
+      "name": "Ali Maihoob",
+      "location": "Dubai UAE",
+      "employer": "Maxima Group UAE",
+      "status": "Current"
+    },
+    {
+      "name": "Ali Maihoob",
+      "location": "Dubai UAE",
+      "employer": "DTL IT LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Ali Maihoob",
+      "location": "Dubai UAE",
+      "employer": "Grand Viewer Portal",
+      "status": "Past"
+    },
+    {
+      "name": "Ali Maihoob",
+      "location": "Dubai UAE",
+      "employer": "Andromedia",
+      "status": "Past"
+    },
+    {
+      "name": "Muhammed Shabith K",
+      "location": "Dubai UAE",
+      "employer": "Iotics",
+      "status": "Current"
+    },
+    {
+      "name": "Mohamed Aslam",
+      "location": "Abu Dhabi UAE",
+      "employer": "Abu Dhabi Commercial Bank",
+      "status": "Current"
+    },
+    {
+      "name": "Mohamed Aslam",
+      "location": "Sharjah UAE",
+      "employer": "SERGAS Group",
+      "status": "Past"
+    },
+    {
+      "name": "Thehsin CJ",
+      "location": "Dubai UAE",
+      "employer": "Emirates Real Estate Solutions",
+      "status": "Current"
+    },
+    {
+      "name": "Thehsin CJ",
+      "location": "Abu Dhabi UAE",
+      "employer": "Department of Health Abu Dhabi",
+      "status": "Past"
+    },
+    {
+      "name": "Thehsin CJ",
+      "location": "Dubai UAE",
+      "employer": "Unity Infotech",
+      "status": "Past"
+    },
+    {
+      "name": "Thehsin CJ",
+      "location": "United Arab Emirates",
+      "employer": "Cinque Technologies",
+      "status": "Past"
+    },
+    {
+      "name": "Thehsin CJ",
+      "location": "Dubai UAE",
+      "employer": "SaaR Information Technology",
+      "status": "Past"
+    },
+    {
+      "name": "Sneha Paul",
+      "location": "Dubai UAE",
+      "employer": "Hashtag Technologies FZCO",
+      "status": "Current"
+    },
+    {
+      "name": "Sneha Paul",
+      "location": "Dubai UAE",
+      "employer": "Al ASMA Technology L.L.C",
+      "status": "Past"
+    },
+    {
+      "name": "Ashwin Balaji",
+      "location": "Dubai UAE",
+      "employer": "BuyAnyInsurance.com",
+      "status": "Current"
+    },
+    {
+      "name": "Ashwin Balaji",
+      "location": "Dubai UAE",
+      "employer": "LCWell DMCC",
+      "status": "Past"
+    },
+    {
+      "name": "Ashwin Balaji",
+      "location": "Dubai UAE",
+      "employer": "BNC Network",
+      "status": "Past"
+    },
+    {
+      "name": "Adnan Bashir",
+      "location": "Abu Dhabi UAE",
+      "employer": "Abu Dhabi TAMM",
+      "status": "Current"
+    },
+    {
+      "name": "Adnan Bashir",
+      "location": "Dubai UAE",
+      "employer": "Prism Marketing Management",
+      "status": "Past"
+    },
+    {
+      "name": "Yasir Shabbir",
+      "location": "Dubai UAE",
+      "employer": "Dubai Department of Economy and Tourism",
+      "status": "Current"
+    },
+    {
+      "name": "Yasir Shabbir",
+      "location": "Dubai UAE",
+      "employer": "Fire Phoenix Trading LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Yasir Shabbir",
+      "location": "Dubai UAE",
+      "employer": "Emirates",
+      "status": "Past"
+    },
+    {
+      "name": "Yasir Shabbir",
+      "location": "Dubai UAE",
+      "employer": "Dubai Health Authority",
+      "status": "Past"
+    },
+    {
+      "name": "Mohammed Irshad P",
+      "location": "Ajman UAE",
+      "employer": "Elementron",
+      "status": "Current"
+    },
+    {
+      "name": "Ahmed Abdelsalam",
+      "location": "Abu Dhabi UAE",
+      "employer": "Qode",
+      "status": "Current"
+    },
+    {
+      "name": "Ahmed Abdelsalam",
+      "location": "Dubai UAE",
+      "employer": "Stroomx Education",
+      "status": "Past"
+    },
+    {
+      "name": "Ahmed Abdelsalam",
+      "location": "Dubai UAE",
+      "employer": "LeadVy",
+      "status": "Past"
+    },
+    {
+      "name": "Eanas Valamparamban",
+      "location": "United Arab Emirates",
+      "employer": "Dubai Electronic Security Center",
+      "status": "Current"
+    },
+    {
+      "name": "Eanas Valamparamban",
+      "location": "United Arab Emirates",
+      "employer": "DP World",
+      "status": "Past"
+    },
+    {
+      "name": "Eanas Valamparamban",
+      "location": "Dubai UAE",
+      "employer": "RAKBANK",
+      "status": "Past"
+    },
+    {
+      "name": "Eanas Valamparamban",
+      "location": "Al Ain UAE",
+      "employer": "United Arab Emirates University",
+      "status": "Past"
+    },
+    {
+      "name": "Jeeva Joseph",
+      "location": "Ajman UAE",
+      "employer": "Thumbay Technologies",
+      "status": "Current"
+    },
+    {
+      "name": "Thuta Min Thway",
+      "location": "United Arab Emirates",
+      "employer": "gsmfeed",
+      "status": "Current"
+    },
+    {
+      "name": "Anvar P S",
+      "location": "Dubai UAE",
+      "employer": "Digipresence",
+      "status": "Current"
+    },
+    {
+      "name": "Bubai Banerjee",
+      "location": "Dubai UAE",
+      "employer": "Drydocks World",
+      "status": "Current"
+    },
+    {
+      "name": "Lahiru Kariyawasam",
+      "location": "Dubai UAE",
+      "employer": "group.one",
+      "status": "Current"
+    },
+    {
+      "name": "Yoseph Desalegn Tapano",
+      "location": "Abu Dhabi UAE",
+      "employer": "Freelance",
+      "status": "Current"
+    },
+    {
+      "name": "Ahsan Masood",
+      "location": "Dubai UAE",
+      "employer": "DAMAC Properties",
+      "status": "Current"
+    },
+    {
+      "name": "Ahsan Masood",
+      "location": "Dubai UAE",
+      "employer": "ePm",
+      "status": "Past"
+    },
+    {
+      "name": "Prabu Thirumurthi",
+      "location": "Dubai UAE",
+      "employer": "Ports Customs & Free Zone Corporation",
+      "status": "Current"
+    },
+    {
+      "name": "Prabu Thirumurthi",
+      "location": "United Arab Emirates",
+      "employer": "Drydocks World",
+      "status": "Past"
+    },
+    {
+      "name": "Nouman Umar",
+      "location": "Dubai UAE",
+      "employer": "Ministry of Human Resources and Emiratisation",
+      "status": "Current"
+    },
+    {
+      "name": "Nouman Umar",
+      "location": "Dubai UAE",
+      "employer": "URUK IT Solutions",
+      "status": "Past"
+    },
+    {
+      "name": "Bairavi Rajamanickam",
+      "location": "Dubai UAE",
+      "employer": "WESTBOND INTERNATIONAL",
+      "status": "Current"
+    },
+    {
+      "name": "Mariyam Sulthana",
+      "location": "Dubai UAE",
+      "employer": "Silverstone Rent A Car Dubai",
+      "status": "Current"
+    },
+    {
+      "name": "Abdul Rubb Aklyath",
+      "location": "Abu Dhabi UAE",
+      "employer": "The Future Vision for Computer Systems and Networks LLC",
+      "status": "Current"
+    },
+    {
+      "name": "Sarmad Hussain",
+      "location": "Abu Dhabi UAE",
+      "employer": "Qode",
+      "status": "Current"
+    },
+    {
+      "name": "Sarmad Hussain",
+      "location": "Dubai UAE",
+      "employer": "Silicon Graphics",
+      "status": "Past"
+    },
+    {
+      "name": "Shemeem P A",
+      "location": "United Arab Emirates",
+      "employer": "Karma Technologies LLC",
+      "status": "Current"
+    },
+    {
+      "name": "Muhammed Ajmal K",
+      "location": "Dubai UAE",
+      "employer": "FocalSoft IT Solution",
+      "status": "Current"
+    },
+    {
+      "name": "Muhammed Ajmal K",
+      "location": "Dubai UAE",
+      "employer": "Eco Express AE",
+      "status": "Past"
+    },
+    {
+      "name": "Shaheen M.H",
+      "location": "Dubai UAE",
+      "employer": "Smart Vision Zone IT Solutions",
+      "status": "Current"
+    },
+    {
+      "name": "Muhammad Shoaib Shafique",
+      "location": "Dubai UAE",
+      "employer": "OTOKO Media GmbH",
+      "status": "Current"
+    },
+    {
+      "name": "Muhammed Hishan",
+      "location": "Dubai UAE",
+      "employer": "Lazulite Technology Services",
+      "status": "Current"
+    },
+    {
+      "name": "Abdulraheem Elsadig",
+      "location": "Abu Dhabi UAE",
+      "employer": "Aqary International Group",
+      "status": "Past"
+    },
+    {
+      "name": "Aswin ks",
+      "location": "Dubai UAE",
+      "employer": "NVSSoft",
+      "status": "Current"
+    },
+    {
+      "name": "FATHIMATH ZOURA",
+      "location": "United Arab Emirates",
+      "employer": "BAB ALOMDA INFORMATION TECHNOLOGY CO.",
+      "status": "Current"
+    },
+    {
+      "name": "FATHIMATH ZOURA",
+      "location": "United Arab Emirates",
+      "employer": "Manazil Group",
+      "status": "Past"
+    },
+    {
+      "name": "FATHIMATH ZOURA",
+      "location": "United Arab Emirates",
+      "employer": "eFatoora",
+      "status": "Past"
+    },
+    {
+      "name": "Amjad Alrefai",
+      "location": "Dubai UAE",
+      "employer": "Flick",
+      "status": "Past"
+    },
+    {
+      "name": "Nayana Prabha P",
+      "location": "Dubai UAE",
+      "employer": "AME",
+      "status": "Past"
+    },
+    {
+      "name": "Nayana Prabha P",
+      "location": "Abu Dhabi UAE",
+      "employer": "Tranetech Software Solutions",
+      "status": "Past"
+    },
+    {
+      "name": "Aneena Karuvathil Koya",
+      "location": "Dubai UAE",
+      "employer": "Trusity",
+      "status": "Past"
+    },
+    {
+      "name": "Ahmad Amer Almadany",
+      "location": "Abu Dhabi UAE",
+      "employer": "Tahaluf Al Emarat Technical Solutions",
+      "status": "Current"
+    },
+    {
+      "name": "Ahmad Amer Almadany",
+      "location": "United Arab Emirates",
+      "employer": "Ministry of Human Resources and Emiratisation",
+      "status": "Past"
+    },
+    {
+      "name": "Ahmad Amer Almadany",
+      "location": "Dubai UAE",
+      "employer": "ENOC",
+      "status": "Past"
+    },
+    {
+      "name": "Ahmad Amer Almadany",
+      "location": "United Arab Emirates",
+      "employer": "OPStudioz",
+      "status": "Past"
+    },
+    {
+      "name": "Chhote Lal Pal",
+      "location": "Dubai UAE",
+      "employer": "HCLTech",
+      "status": "Current"
+    },
+    {
+      "name": "Naveen Gupta",
+      "location": "Abu Dhabi UAE",
+      "employer": "Abu Dhabi Digital Authority (ADDA)",
+      "status": "Current"
+    },
+    {
+      "name": "Naveen Gupta",
+      "location": "Abu Dhabi UAE",
+      "employer": "Capgemini",
+      "status": "Past"
+    },
+    {
+      "name": "Nikita Patil",
+      "location": "Dubai UAE",
+      "employer": "Quantum Horizon Technology LLC",
+      "status": "Current"
+    },
+    {
+      "name": "Adonis Tividad",
+      "location": "Dubai UAE",
+      "employer": "Splash Software LLC",
+      "status": "Current"
+    },
+    {
+      "name": "Adonis Tividad",
+      "location": "United Arab Emirates",
+      "employer": "Alphanumeric Tech",
+      "status": "Past"
+    },
+    {
+      "name": "Adonis Tividad",
+      "location": "Dubai UAE",
+      "employer": "Juma Al Majid Group",
+      "status": "Past"
+    },
+    {
+      "name": "Adonis Tividad",
+      "location": "Dubai UAE",
+      "employer": "Mindspace Communication LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Adonis Tividad",
+      "location": "United Arab Emirates",
+      "employer": "Canwrx",
+      "status": "Past"
+    },
+    {
+      "name": "Adonis Tividad",
+      "location": "United Arab Emirates",
+      "employer": "Kito Enterprises General Trading LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Adonis Tividad",
+      "location": "United Arab Emirates",
+      "employer": "Bin Saif Group",
+      "status": "Past"
+    },
+    {
+      "name": "Adonis Tividad",
+      "location": "Dubai UAE",
+      "employer": "TAMCO MIDDLE EAST LTD.",
+      "status": "Past"
+    },
+    {
+      "name": "Sufail Ahammed N",
+      "location": "United Arab Emirates",
+      "employer": "Verve Management UAE",
+      "status": "Current"
+    },
+    {
+      "name": "Theertha prasad D.E",
+      "location": "Dubai UAE",
+      "employer": "Emirates",
+      "status": "Current"
+    },
+    {
+      "name": "Athira Sajeevan",
+      "location": "United Arab Emirates",
+      "employer": "Akarat.com",
+      "status": "Current"
+    },
+    {
+      "name": "Matin Sangabi",
+      "location": "United Arab Emirates",
+      "employer": "Flyksoft solutions LLC",
+      "status": "Current"
+    },
+    {
+      "name": "Nada CC",
+      "location": "Al Ain, Abu Dhabi Emirate, UAE",
+      "employer": "Techsquare IT Solutions",
+      "status": "Current"
+    },
+    {
+      "name": "Nada CC",
+      "location": "Al Ain, Abu Dhabi Emirate, UAE",
+      "employer": "ZMB Advertising LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Anoop AJ",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "Cloud Technologies L.L.C",
+      "status": "Current"
+    },
+    {
+      "name": "Anoop AJ",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "ADNOC Group",
+      "status": "Current"
+    },
+    {
+      "name": "Anoop AJ",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "Smart Vision",
+      "status": "Past"
+    },
+    {
+      "name": "Anoop AJ",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "Cartel IT Solutions LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Alfer Jay Salvador",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "FMS Tech.",
+      "status": "Current"
+    },
+    {
+      "name": "Alfer Jay Salvador",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "AZTech Training & Consultancy",
+      "status": "Past"
+    },
+    {
+      "name": "Alfer Jay Salvador",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "Venture Horizon",
+      "status": "Past"
+    },
+    {
+      "name": "Mubarak Alameri",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "Integrated Transport Centre - ITCAbuDhabi",
+      "status": "Past"
+    },
+    {
+      "name": "Mubarak Alameri",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "ipack (International Aseptic Paperboard Manufacturing)",
+      "status": "Past"
+    },
+    {
+      "name": "Jaseela Jamal",
+      "location": "Sharjah Emirate UAE",
+      "employer": "Sharjah Municipality",
+      "status": "Current"
+    },
+    {
+      "name": "Jaseela Jamal",
+      "location": "Sharjah Emirate UAE",
+      "employer": "Central Hospital Sharjah",
+      "status": "Past"
+    },
+    {
+      "name": "Jaseela Jamal",
+      "location": "Sharjah Emirate UAE",
+      "employer": "Dubai Airport Freezone Authority - DAFZA",
+      "status": "Past"
+    },
+    {
+      "name": "Usman khan",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "Maneuver Military Equipments Trading",
+      "status": "Past"
+    },
+    {
+      "name": "Mohammed Ajmal Shan",
+      "location": "UAE",
+      "employer": "Network Smart Solutions",
+      "status": "Current"
+    },
+    {
+      "name": "Mohammed Ajmal Shan",
+      "location": "UAE",
+      "employer": "Erick Trading LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Mohammed Ajmal Shan",
+      "location": "UAE",
+      "employer": "Dubai International Cricket Stadium",
+      "status": "Past"
+    },
+    {
+      "name": "Mohammed Ajmal Shan",
+      "location": "UAE",
+      "employer": "Elegant Tag Trading LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Mohammed Ajmal Shan",
+      "location": "UAE",
+      "employer": "ADNEC Group",
+      "status": "Past"
+    },
+    {
+      "name": "Mufaddal Calcuttawala",
+      "location": "Dubai UAE",
+      "employer": "Azaya LLC",
+      "status": "Current"
+    },
+    {
+      "name": "Muhammed Midlaj T",
+      "location": "Dubai UAE",
+      "employer": "Royal Class",
+      "status": "Current"
+    },
+    {
+      "name": "Neha Fazal",
+      "location": "UAE",
+      "employer": "Direct Axis Technology",
+      "status": "Current"
+    },
+    {
+      "name": "Allen Mathew",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "Taqniat Intelligent Solutions",
+      "status": "Current"
+    },
+    {
+      "name": "Allen Mathew",
+      "location": "Dubai UAE",
+      "employer": "Suadeo",
+      "status": "Past"
+    },
+    {
+      "name": "Allen Mathew",
+      "location": "Dubai UAE",
+      "employer": "Manlift Group",
+      "status": "Past"
+    },
+    {
+      "name": "Allen Mathew",
+      "location": "Sharjah Emirate UAE",
+      "employer": "Maxzone Computer Consultancy",
+      "status": "Past"
+    },
+    {
+      "name": "JiLs Thomas",
+      "location": "UAE (Remote)",
+      "employer": "Delphi Consulting Middle East",
+      "status": "Current"
+    },
+    {
+      "name": "JiLs Thomas",
+      "location": "Dubai UAE",
+      "employer": "Tech Mahindra",
+      "status": "Past"
+    },
+    {
+      "name": "JiLs Thomas",
+      "location": "Dubai UAE",
+      "employer": "Deira Travel & Tourist Agency",
+      "status": "Past"
+    },
+    {
+      "name": "Yamen Baer",
+      "location": "Dubai UAE",
+      "employer": "SAMER AL GADDAH INTERNATIONAL GENERAL TRADING CO. L.L.C",
+      "status": "Past"
+    },
+    {
+      "name": "Risvan Mp",
+      "location": "Al Ain, Abu Dhabi Emirate UAE",
+      "employer": "Nael General Contracting Group",
+      "status": "Current"
+    },
+    {
+      "name": "Muhammad Ali",
+      "location": "Dubai UAE",
+      "employer": "Danube Home",
+      "status": "Current"
+    },
+    {
+      "name": "Muhammad Ali",
+      "location": "Dubai UAE",
+      "employer": "Buzinessware",
+      "status": "Past"
+    },
+    {
+      "name": "Muhammad Ali",
+      "location": "Dubai UAE",
+      "employer": "Nemesis International",
+      "status": "Past"
+    },
+    {
+      "name": "Muhammad Ali",
+      "location": "Dubai UAE",
+      "employer": "Alwafaa Group",
+      "status": "Past"
+    },
+    {
+      "name": "Umar Abbas",
+      "location": "Dubai UAE",
+      "employer": "Reactive Space",
+      "status": "Current"
+    },
+    {
+      "name": "Umar Abbas",
+      "location": "Dubai UAE",
+      "employer": "JLD International IT Solutions LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Seemab Arshad",
+      "location": "UAE",
+      "employer": "MedImpact Healthcare Systems Inc.",
+      "status": "Current"
+    },
+    {
+      "name": "Seemab Arshad",
+      "location": "Dubai UAE",
+      "employer": "Rikks group of companies dubai",
+      "status": "Past"
+    },
+    {
+      "name": "Ghulam Muhammad",
+      "location": "Dubai UAE",
+      "employer": "Themetahub LTD",
+      "status": "Past"
+    },
+    {
+      "name": "Muhammad Mohsin",
+      "location": "Dubai UAE",
+      "employer": "AHEAD FZCO",
+      "status": "Current"
+    },
+    {
+      "name": "Ahmed Gamal",
+      "location": "Dubai UAE",
+      "employer": "Ghobash Group",
+      "status": "Current"
+    },
+    {
+      "name": "Ahmed Gamal",
+      "location": "Dubai UAE",
+      "employer": "CNS Middle East",
+      "status": "Current"
+    },
+    {
+      "name": "Muhammad Muntazir Mehdi",
+      "location": "Dubai UAE",
+      "employer": "PeoplesDex",
+      "status": "Past"
+    },
+    {
+      "name": "Saleem Sajid",
+      "location": "Dubai UAE",
+      "employer": "TEKLINKED",
+      "status": "Current"
+    },
+    {
+      "name": "Saleem Sajid",
+      "location": "UAE",
+      "employer": "Belsons",
+      "status": ""
+    },
+    {
+      "name": "Muhammad Sufiyan S M",
+      "location": "UAE",
+      "employer": "Shenzhou Capital",
+      "status": "Current"
+    },
+    {
+      "name": "ABDUL ADIL EP",
+      "location": "Dubai UAE",
+      "employer": "Yeepeey Technologies",
+      "status": "Past"
+    },
+    {
+      "name": "Nikitha V Nayak",
+      "location": "Dubai UAE",
+      "employer": "Taslleeh Facilities Management",
+      "status": "Current"
+    },
+    {
+      "name": "Mohamed Azarudeen",
+      "location": "UAE",
+      "employer": "Freelance Web Developer (Full Stack Developer)",
+      "status": "Current"
+    },
+    {
+      "name": "Dev Ofori Rockson Richard",
+      "location": "UAE",
+      "employer": "We One",
+      "status": "Current"
+    },
+    {
+      "name": "Hussain Tayyab Ali",
+      "location": "Dubai UAE",
+      "employer": "Mauritz Jarl Software House",
+      "status": "Current"
+    },
+    {
+      "name": "Hussain Tayyab Ali",
+      "location": "Dubai UAE",
+      "employer": "JustKidding LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Hussain Tayyab Ali",
+      "location": "Dubai UAE",
+      "employer": "Mohammad Omar Al Majid Group General Trading LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Hussain Tayyab Ali",
+      "location": "Dubai UAE",
+      "employer": "Magrudy Enterprises LLC",
+      "status": "Past"
+    },
+    {
+      "name": "Mohammad Alsmadi",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "Abu Dhabi Social Support Authority",
+      "status": "Current"
+    },
+    {
+      "name": "Taimoor Raza",
+      "location": "Dubai UAE",
+      "employer": "Sana Commerce",
+      "status": "Current"
+    },
+    {
+      "name": "Taimoor Raza",
+      "location": "Dubai UAE",
+      "employer": "Aurora Ai",
+      "status": "Past"
+    },
+    {
+      "name": "Amuthan Sakthivel",
+      "location": "Abu Dhabi Emirate UAE",
+      "employer": "Digital14",
+      "status": "Past"
+    },
+    {
+      "name": "Arbkan Arshad",
+      "location": "Dubai UAE",
+      "employer": "TEKTRONIX TECHNOLOGIES",
+      "status": "Current"
+    },
+    {
+      "name": "Hashir Salam",
+      "location": "Dubai UAE",
+      "employer": "Chalhoub Group",
+      "status": "Current"
+    },
+    {
+      "name": "Hashir Salam",
+      "location": "Dubai UAE",
+      "employer": "Careem",
+      "status": "Past"
+    },
+    {
+      "name": "Swapna Mahajan",
+      "location": "Dubai UAE",
+      "employer": "Emirates NBD",
+      "status": "Current"
+    },
+    {
+      "name": "Swapna Mahajan",
+      "location": "Dubai UAE",
+      "employer": "Landmark Group",
+      "status": "Past"
+    },
+    {
+      "name": "Swapna Mahajan",
+      "location": "Dubai UAE",
+      "employer": "DP World",
+      "status": "Past"
+    },
+    {
+      "name": "Ali Mansoor Qadir",
+      "location": "Sharjah UAE",
+      "employer": "Fiverr",
+      "status": "Current"
+    },
+    {
+      "name": "Ali Mansoor Qadir",
+      "location": "Sharjah UAE",
+      "employer": "Freelance (Self-employed)",
+      "status": "Past"
+    },
+    {
+      "name": "Prateek Tiwari",
+      "location": "Dubai UAE",
+      "employer": "Blockchain",
+      "status": "Current"
+    },
+    {
+      "name": "Mohammad Waseem Alkhen",
+      "location": "Dubai UAE",
+      "employer": "Talabna.ae",
+      "status": "Past"
+    },
+    {
+      "name": "Mohammad Waseem Alkhen",
+      "location": "Dubai UAE",
+      "employer": "airssist",
+      "status": "Past"
+    },
+    {
+      "name": "Vaishnavi K Shylaji",
+      "location": "Dubai UAE",
+      "employer": "Timesworld",
+      "status": "Current"
+    },
+    {
+      "name": "Vaishnavi K Shylaji",
+      "location": "Dubai UAE",
+      "employer": "Direct Axis Technology",
+      "status": "Past"
+    },
+    {
+      "name": "Ahmar Faraz",
+      "location": "Dubai UAE",
+      "employer": "TalentMicro",
+      "status": "Current"
+    },
+    {
+      "name": "Nafseer CK",
+      "location": "Dubai UAE",
+      "employer": "OTT",
+      "status": "Current"
+    },
+    {
+      "name": "Nafseer CK",
+      "location": "Dubai UAE",
+      "employer": "Newsreels",
+      "status": "Past"
+    },
+    {
+      "name": "Nafseer CK",
+      "location": "Dubai UAE",
+      "employer": "Indus Real Estate",
+      "status": "Past"
+    },
+    {
+      "name": "HANANA KH",
+      "location": "Dubai UAE",
+      "employer": "EPG Ehrhardt Partner Group",
+      "status": "Past"
+    },
+    {
+      "name": "HANANA KH",
+      "location": "Dubai UAE",
+      "employer": "ADS CONTRACTING & DECORATION",
+      "status": "Past"
+    }
+  ]
+}
